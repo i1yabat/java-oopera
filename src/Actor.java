@@ -13,7 +13,7 @@ public class Actor extends Person {
     // Перегрузка toString для корректного вывода
     @Override
     public String toString() {
-        return getName() + " " + getSurname() + " (" + height + ")";
+        return name + " " + surname + " (" + height + ")";
     }
 
     // Перегрузка equals для корректного сравнения актеров
@@ -23,14 +23,14 @@ public class Actor extends Person {
         if (obj == null) return false;
         if (obj.getClass() != this.getClass()) return false;
         Actor otherActor = (Actor) obj;
-        return getName().equals(otherActor.getName()) &&
-                getSurname().equals(otherActor.getSurname()) &&
+        return name.equals(otherActor.name) &&
+                surname.equals(otherActor.surname) &&
                 height == otherActor.height;
     }
 
     // Перегрузка hashCode для корректного сравнения актеров
     @Override
     public int hashCode() {
-        return Objects.hash(getName(), getSurname(), height);
+        return Objects.hash(name, surname, height);
     }
 }

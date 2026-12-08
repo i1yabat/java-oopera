@@ -1,8 +1,8 @@
 public class Person {
     // Объявление переменных
-    private final String name;
-    private final String surname;
-    private final Gender gender;
+    protected final String name;
+    protected final String surname;
+    protected final Gender gender;
 
     // Конструктор
     public Person(String name, String surname, Gender gender) {
@@ -12,16 +12,8 @@ public class Person {
     }
 
     // Геттеры
-    public String getName() {
-        return name;
-    }
-
     public String getSurname() {
         return surname;
-    }
-
-    public Gender getGender() {
-        return gender;
     }
 
     // Перегрузка toString для корректного вывода
