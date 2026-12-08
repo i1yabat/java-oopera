@@ -25,8 +25,7 @@ public class Actor extends Person {
         Actor otherActor = (Actor) obj;
         return getName().equals(otherActor.getName()) &&
                 getSurname().equals(otherActor.getSurname()) &&
-                height == otherActor.height &&
-                getGender() == otherActor.getGender();
+                height == otherActor.height;
     }
 
     // Перегрузка hashCode для корректного сравнения актеров

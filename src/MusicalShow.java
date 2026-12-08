@@ -11,6 +11,15 @@ public class MusicalShow extends Show {
         this.librettoText = librettoText;
     }
 
+    // Необходимый по заданию конструктор со всеми полями (не используется)
+    public MusicalShow(String title, int duration, Director director,
+                       ArrayList<Actor> listOfActors, Person musicAuthor,
+                       String librettoText) {
+        super(title, duration, director, listOfActors);
+        this.musicAuthor = musicAuthor;
+        this.librettoText = librettoText;
+    }
+
     // Назначение автора музыки спектаклю
     public void setMusicAuthor(Person musicAuthor) {
         this.musicAuthor = musicAuthor;

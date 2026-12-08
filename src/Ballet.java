@@ -9,6 +9,14 @@ public class Ballet extends MusicalShow {
         super(title, duration, librettoText);
     }
 
+    // Необходимый по заданию конструктор со всеми полями (не используется)
+    public Ballet(String title, int duration, Director director,
+                  ArrayList<Actor> listOfActors, Person musicAuthor,
+                  String librettoText, Person choreographer) {
+        super(title, duration, director, listOfActors, musicAuthor, librettoText);
+        this.choreographer = choreographer;
+    }
+
     // Назначение хореографа спектаклю
     public void setChoreographer(Person choreographer) {
         this.choreographer = choreographer;

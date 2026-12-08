@@ -14,6 +14,15 @@ public class Show {
         this.listOfActors = new ArrayList<>();
     }
 
+    // Необходимый по заданию конструктор со всеми полями (не используется)
+    public Show(String title, int duration, Director director,
+                ArrayList<Actor> listOfActors) {
+        this.title = title;
+        this.duration = duration;
+        this.director = director;
+        this.listOfActors = new ArrayList<>(listOfActors);
+    }
+
     // Вывод информации о всех актерах
     public void printAllActorsInfo() {
         for (Actor actor : listOfActors) {
