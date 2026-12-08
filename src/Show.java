@@ -1,32 +1,32 @@
 import  java.util.ArrayList;
 
 public class Show {
-    String title;
-    int duration;
-    Director director;
-    ArrayList<Actor> listOfActors;
+    // Объявление переменных
+    private final String title;
+    private final int duration;
+    private Director director;
+    private final ArrayList<Actor> listOfActors;
 
-    public Show(String title, int duration, Director director, ArrayList<Actor> listOfActors) {
+    // Конструктор
+    public Show(String title, int duration) {
         this.title = title;
         this.duration = duration;
-        this.director = director;
-        this.listOfActors = listOfActors;
+        this.listOfActors = new ArrayList<>();
     }
 
-    public Show(String title, int duration) {
-        this(title, duration, null, new ArrayList<>());
-    }
-
+    // Вывод информации о всех актерах
     public void printAllActorsInfo() {
         for (Actor actor : listOfActors) {
             System.out.println(actor);
         }
     }
 
+    // Назначение директора спектаклю
     public void setDirector(Director director) {
         this.director = director;
     }
 
+    // Вывод информации о директоре
     public void printDirectorInfo() {
         if (director == null) {
             System.out.println("Режиссёр не назначен.");
@@ -35,6 +35,7 @@ public class Show {
         System.out.println(director);
     }
 
+    // Добавление нового актера в список
     public void addNewActor(Actor newActor) {
         for (Actor actor : listOfActors) {
             if (actor.equals(newActor)) {
@@ -45,6 +46,7 @@ public class Show {
         listOfActors.add(newActor);
     }
 
+    // Замена актера в списке
     public void changeActor(Actor newActor, String oldActorSurname) {
         for (int i = 0; i < listOfActors.size(); i++) {
             Actor actor = listOfActors.get(i);
